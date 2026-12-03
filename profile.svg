@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title description">
+  <title id="title">Wesley Boyd profile portrait</title>
+  <desc id="description">A simple illustrated portrait of a professional web developer</desc>
+  <rect width="180" height="180" fill="#dfeaf0"/>
+  <circle cx="90" cy="68" r="38" fill="#b97850"/>
+  <path d="M52 68c1-31 16-47 38-47 24 0 39 17 39 48-12-2-23-11-29-23-10 14-27 20-48 22z" fill="#263440"/>
+  <path d="M35 180c3-45 24-67 55-67s52 22 55 67z" fill="#315b78"/>
+  <path d="M70 119l20 20 20-20c-6-4-12-6-20-6s-14 2-20 6z" fill="#f7f4ed"/>
+  <circle cx="76" cy="69" r="3" fill="#263440"/>
+  <circle cx="104" cy="69" r="3" fill="#263440"/>
+  <path d="M78 88c7 6 17 6 24 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>
